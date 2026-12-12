@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#64A8FF</color>
+    <color name="md_on_primary">#0B1F3A</color>
+    <color name="md_secondary">#52C4BF</color>
+    <color name="md_background">#11161D</color>
+    <color name="md_surface">#1A222D</color>
+    <color name="md_surface_variant">#25303F</color>
+    <color name="md_text_primary">#ECF2F8</color>
+    <color name="md_text_secondary">#9AA8B8</color>
+    <color name="md_error">#EF5350</color>
+</resources>

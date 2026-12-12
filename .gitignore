@@ -1,0 +1,16 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+**/build/
+captures/
+.cxx/
+*.apk
+*.aab
+
+# PHP / Uploads / OS
+php-api/uploads/*
+!php-api/uploads/.htaccess
+.DS_Store
+Thumbs.db
